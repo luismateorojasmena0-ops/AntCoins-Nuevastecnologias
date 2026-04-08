@@ -1,95 +1,107 @@
-🐍 AntCoins - Módulo de Análisis de Datos
 Luis mateo rojas mena 
 Alejandra rueda Vélez (grupo viernes 6)
 franyelis (grupo viernes 6)
 
-📊 Descripción
- AntCoins es una solución educativa enfocada en la gestión y control de gastos hormiga 💸, integrando tecnologías modernas como:
-•	🐍 Python (análisis de datos)
-•	⚛️ React (frontend)
-•	☕ Spring Boot (backend)
-Este repositorio contiene el módulo de análisis de datos en Python, encargado de procesar, limpiar y analizar la información financiera del usuario para generar insights útiles que faciliten la toma de decisiones.
-El objetivo es ayudar a las personas a identificar patrones de gasto pequeños pero frecuentes que impactan significativamente sus finanzas personales.
-________________________________________
-🚀 Funcionalidades principales
-•	📥 Carga y procesamiento de datos de gastos
-•	🧹 Limpieza y transformación de datos
-•	📈 Análisis exploratorio (EDA)
-•	🔍 Identificación de gastos hormiga
-•	📊 Generación de métricas e indicadores clave
-•	🧠 Base para futuros modelos predictivos
-________________________________________
-🛠️ Tecnologías utilizadas
-•	🐍 Python 3.x
-•	📊 Pandas
-•	🔢 NumPy (opcional)
-•	📉 Matplotlib / Seaborn (opcional para visualización)
-________________________________________
-⚙️ Instalación
-Sigue estos pasos para configurar el entorno:
-# 1️⃣ Clonar el repositorio
-git clone https://github.com/tu-usuario/neoApp-python.git
+# 🐜💰 AntCoins - Análisis Inteligente de Gastos Hormiga
 
-# 2️⃣ Entrar al directorio
-cd neoApp-python
+**AntCoins** es una solución educativa fullstack enfocada en el análisis y gestión de **gastos hormiga**, aquellos pequeños gastos diarios que impactan significativamente las finanzas personales.
 
-# 3️⃣ Crear entorno virtual (opcional pero recomendado)
-python -m venv venv
+Este repositorio corresponde al **módulo de análisis de datos en Python**, encargado de transformar datos financieros en información valiosa para la toma de decisiones.
 
-# 4️⃣ Activar entorno virtual
-# En Windows:
-venv\Scripts\activate
-# En Mac/Linux:
-source venv/bin/activate
+---
 
-# 5️⃣ Instalar dependencias
-pip install pandas
-________________________________________
-📦 Uso básico de Pandas
-Algunos comandos clave que se utilizan en este proyecto:
-import pandas as pd
+## 🌍 Contexto del Problema
 
-# 📥 Cargar datos
-df = pd.read_csv("gastos.csv")
+En la vida diaria, es común realizar pequeños gastos como:
 
-# 👀 Ver primeras filas
-df.head()
+- ☕ Café
+- 🍪 Snacks
+- 🚕 Transporte
+- 📱 Suscripciones
 
-# 📊 Resumen estadístico
-df.describe()
+Aunque parecen insignificantes, estos gastos acumulados pueden representar una parte importante del presupuesto mensual.
 
-# 🧹 Limpieza de datos
-df.dropna(inplace=True)
+📌 Problemas identificados:
+- Falta de control financiero
+- Baja visibilidad de gastos pequeños
+- Dificultad para analizar hábitos de consumo
+- Ausencia de herramientas accesibles de análisis
 
-# 🔍 Filtrar gastos hormiga (ejemplo)
-gastos_hormiga = df[df["monto"] < 10]
+---
 
-# 📈 Agrupar por categoría
-df.groupby("categoria")["monto"].sum()
-________________________________________
-📁 Estructura del proyecto
-neoApp-python/
-│
-├── data/              # 📂 Datos crudos y procesados
-├── notebooks/        # 📓 Análisis exploratorio
-├── src/              # 🧠 Lógica del análisis
-├── reports/          # 📊 Resultados y visualizaciones
-└── README.md         # 📄 Documentación
-________________________________________
-🎯 Objetivo educativo
-Este proyecto está diseñado para:
-•	👨‍💻 Aprender análisis de datos con Python
-•	🔗 Integrar múltiples tecnologías (full stack)
-•	💡 Resolver problemas reales de finanzas personales
-•	📚 Aplicar buenas prácticas de desarrollo
-________________________________________
-🤝 Contribuciones
-¡Las contribuciones son bienvenidas! 🚀
-Puedes mejorar análisis, agregar visualizaciones o proponer nuevas funcionalidades.
-________________________________________
-📌 Futuras mejoras
-•	🤖 Modelos de predicción de gastos
-•	📊 Dashboards interactivos
-•	🔗 Integración con API backend (Spring Boot)
-•	⚛️ Conexión en tiempo real con frontend
+## 🎯 Objetivo del Proyecto
 
+AntCoins busca:
+
+- 📊 Analizar hábitos de consumo
+- 🔍 Identificar patrones de gasto
+- 💡 Generar insights financieros
+- 📈 Facilitar la toma de decisiones
+- 🧠 Promover educación financiera basada en datos
+
+---
+
+## 🧩 Arquitectura del Sistema
+
+El proyecto está diseñado como una solución moderna distribuida:
+
+- 🐍 **Python (Data Layer)** → Procesamiento y análisis de datos
+- ⚛️ **React (Frontend)** → Visualización de información
+- ☕ **Spring Boot (Backend)** → API REST y lógica de negocio
+
+---
+
+## 🧠 Alcance del Módulo Python
+
+Este módulo se encarga de:
+
+### 📥 Ingesta de Datos
+- Lectura de archivos CSV y Excel
+- Estandarización de formatos de entrada
+
+### 🧹 Limpieza de Datos
+- Eliminación de valores nulos
+- Corrección de inconsistencias
+- Normalización de categorías
+
+### 🔄 Transformación de Datos
+- Creación de variables derivadas
+- Agrupación por categorías y fechas
+- Conversión de tipos de datos
+
+### 📊 Análisis Exploratorio (EDA)
+- Estadísticas descriptivas
+- Distribución de gastos
+- Identificación de outliers
+
+### 📈 Generación de Métricas
+- Gasto total (diario, semanal, mensual)
+- Promedio por categoría
+- Frecuencia de consumo
+
+### 🔍 Detección de Patrones
+- Identificación de hábitos recurrentes
+- Días de mayor gasto
+- Categorías predominantes
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+
+| Tecnología | Uso |
+|----------|------|
+| 🐍 Python 3.x | Lenguaje principal |
+| 🐼 Pandas | Manipulación de datos |
+| 🔢 NumPy | Cálculos numéricos |
+| 📉 Matplotlib | Visualización |
+| 🎨 Seaborn | Visualización avanzada |
+
+---
+
+## ⚙️ Instalación
+
+### 1️⃣ Clonar repositorio
+
+```bash
+git clone https://github.com/tu-usuario/antcoins-data.git
+cd antcoins-data
